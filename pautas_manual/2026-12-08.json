@@ -1,0 +1,402 @@
+{
+  "fecha": "2026-12-08",
+  "archivo": "martes 8 de diciembre, feriado (imagen)",
+  "filas": [
+    [
+      "EFE SUR",
+      "",
+      "martes, 8 de diciembre de 2026",
+      "EMPRESA FERROCARRILES DEL ESTADO",
+      "",
+      "EQUIPO TRACCIÓN CC"
+    ],
+    [
+      "TURNOS",
+      "",
+      "SERVICIOS",
+      "MAQUINISTA",
+      "AYUDANTE",
+      "APERTURA",
+      "",
+      "TRASLADO",
+      "BASE",
+      "",
+      "INICIO",
+      "",
+      "BASE",
+      "TRASLADO",
+      "TERMINO"
+    ],
+    [
+      "77",
+      "",
+      "REC EZ MAÑANA",
+      "R. GUTIERREZ",
+      "M. ARRIAGADA",
+      "EZ",
+      "07:00",
+      "",
+      "EZ",
+      "",
+      "07:00",
+      "",
+      "EZ",
+      "",
+      "14:30",
+      "EZ"
+    ],
+    [
+      "80",
+      "",
+      "20850-20882",
+      "M. VALLEJOS",
+      "G. BAHAMONDEZ",
+      "LJ",
+      "07:20",
+      "",
+      "LJ CO",
+      "",
+      "07:20",
+      "",
+      "EZ V4",
+      "",
+      "12:30",
+      "EZ"
+    ],
+    [
+      "81",
+      "",
+      "20883-20857-844-20884",
+      "J. HERRERA",
+      "L. MONTALBA",
+      "EZ",
+      "07:45",
+      "",
+      "EZ",
+      "",
+      "07:45",
+      "",
+      "EZ",
+      "",
+      "14:15",
+      "EZ"
+    ],
+    [
+      "83",
+      "",
+      "20887-20859-20846-20888",
+      "L. FERNANDEZ",
+      "J. BURGOS",
+      "EZ",
+      "11:30",
+      "",
+      "EZ V4",
+      "",
+      "11:30",
+      "",
+      "EZ V4",
+      "",
+      "18:15",
+      "EZ"
+    ],
+    [
+      "86",
+      "",
+      "REC EZ TARDE",
+      "S. TORRES",
+      "A. FUENTES",
+      "EZ",
+      "14:30",
+      "",
+      "EZ",
+      "",
+      "14:30",
+      "",
+      "EZ",
+      "",
+      "22:00",
+      "EZ"
+    ],
+    [
+      "89",
+      "",
+      "20243-20845-20848-20268",
+      "L. CARRIZO",
+      "D. GARRIDO",
+      "EZ",
+      "15:15",
+      "",
+      "EZ",
+      "",
+      "15:15",
+      "",
+      "EZ",
+      "",
+      "22:15",
+      "EZ"
+    ],
+    [
+      "92",
+      "",
+      "REC EZ-20891-20847-maniobra",
+      "A. ARRIAGADA",
+      "O. SANZANA",
+      "EZ",
+      "17:15",
+      "",
+      "EZ V4",
+      "",
+      "17:15",
+      "",
+      "LJ CO",
+      "",
+      "23:15",
+      "LJ"
+    ],
+    [
+      "",
+      "",
+      "AM",
+      "O. LARENAS"
+    ],
+    [
+      "",
+      "",
+      "DESCANSO"
+    ],
+    [
+      "",
+      "",
+      "C. BUSTAMANTE",
+      "G. DURAN",
+      "M. NAVARRETE"
+    ],
+    [
+      "",
+      "",
+      "J. TAPIA",
+      "C. ACUÑA",
+      "L. PEREZ"
+    ],
+    [
+      "",
+      "",
+      "V. MORALES",
+      "W. GONZALEZ",
+      "C. VILLAR"
+    ],
+    [
+      "",
+      "",
+      "W. SOLIS",
+      "B. TOLEDO",
+      "M. HUIRCAN"
+    ],
+    [
+      "",
+      "",
+      "P. DONOSO",
+      "C. PUENTES",
+      "C. CUEVAS"
+    ],
+    [
+      "",
+      "",
+      "R. PRADENAS",
+      "J. TAPIA",
+      "C. BELLO"
+    ],
+    [
+      "",
+      "",
+      "J. MELO",
+      "B. BUSTAMANTE",
+      "M. PEREIRA"
+    ],
+    [
+      "",
+      "",
+      "A. ASTETE",
+      "P. MUÑOZ",
+      "D. CONTRERAS"
+    ],
+    [
+      "",
+      "",
+      "E. CONTRERAS",
+      "J. CABEZA",
+      "P. NAVARRETE"
+    ],
+    [
+      "",
+      "",
+      "G. ZUÑIGA",
+      "B. GONZALEZ",
+      "B. ROCHA"
+    ],
+    [
+      "",
+      "",
+      "S. YAÑEZ",
+      "R. MORA",
+      "A. QUEIROLO"
+    ],
+    [
+      "",
+      "",
+      "N. HENRIQUEZ",
+      "M. SANHUEZA",
+      "O. HENRIQUEZ"
+    ],
+    [
+      "",
+      "",
+      "N. GONZALEZ",
+      "M. RAMOS",
+      "I. BURGOS PILAR"
+    ],
+    [
+      "",
+      "",
+      "J. MONTIEL",
+      "D. PROVOSTE",
+      "A. PARRA"
+    ],
+    [
+      "",
+      "",
+      "N. J. HENRIQUEZ",
+      "B. ESPINOZA",
+      "S. PEÑA"
+    ],
+    [
+      "",
+      "",
+      "M. CONTRERAS",
+      "D. GALDAMES",
+      "C. BIZAMA"
+    ],
+    [
+      "",
+      "",
+      "A. SAAVEDRA",
+      "B. HENRIQUEZ",
+      "S. PEDREROS"
+    ],
+    [
+      "",
+      "",
+      "F. PAVEZ",
+      "C. RIOS",
+      "C. BRAVO"
+    ],
+    [
+      "",
+      "",
+      "E. ROMAN",
+      "L. PEÑA",
+      "M. RIFO"
+    ],
+    [
+      "",
+      "",
+      "G. ARANDA",
+      "E. TOLEDO",
+      "E. RAMIREZ"
+    ],
+    [
+      "",
+      "",
+      "L. PEDREROS",
+      "C. DAZA",
+      "C. SOTO"
+    ],
+    [
+      "",
+      "",
+      "E. SUAREZ",
+      "B. NOVOA",
+      "D. CASTILLO"
+    ],
+    [
+      "",
+      "",
+      "J. CORTEZ",
+      "D. OÑATE",
+      "J. MELLA"
+    ],
+    [
+      "",
+      "",
+      "R. GARRIDO",
+      "M. ROJAS",
+      "B. ANGEL"
+    ],
+    [
+      "",
+      "",
+      "B. MOLINA",
+      "D. AVELLO",
+      "J. CHAPARRO"
+    ],
+    [
+      "",
+      "",
+      "C. ARREPOL",
+      "C. PILAR",
+      "V. PARRA"
+    ],
+    [
+      "",
+      "",
+      "H. RIQUELME",
+      "C. ALVEAR",
+      "D. SAAVEDRA"
+    ],
+    [
+      "",
+      "",
+      "N. OLMOS",
+      "L. ROJAS",
+      "J. QUINTANA"
+    ],
+    [
+      "",
+      "",
+      "G. LEIVA",
+      "",
+      "D. CONTRERAS"
+    ],
+    [
+      "",
+      "",
+      "LICENCIA MEDICA"
+    ],
+    [
+      "",
+      "",
+      "A. ASCENCIO (23 dic)",
+      "P. REYES (22 dic)",
+      "J. ZAMORA (11 dic.)"
+    ],
+    [
+      "",
+      "",
+      "C. HENRIQUEZ (16 dic)",
+      "",
+      "J. ARANEDA (20 dic)"
+    ],
+    [
+      "",
+      "",
+      "FERIADO"
+    ],
+    [
+      "",
+      "",
+      "G. SOLAR (21 Dic)",
+      "",
+      "D. CASANOVA (21 Dic)"
+    ]
+  ]
+}
