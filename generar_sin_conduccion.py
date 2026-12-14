@@ -29,7 +29,7 @@ BASE = Path(__file__).resolve().parent
 DESTINO = BASE / "SIN CONDUCCION"
 
 # Lo que se copia tal cual: es lo mismo que se sube hoy al repositorio.
-CARPETAS = ["pautas", "prevenciones", "grafico", "personal"]
+CARPETAS = ["pautas", "prevenciones", "grafico", "personal", "equipos"]
 ARCHIVOS = ["sw.js", "manifest.json", "icon-512.png", "logo-syncrored.png"]
 
 ABRE = ">>> MODO CONDUCCION >>>"
