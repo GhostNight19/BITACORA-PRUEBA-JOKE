@@ -1,0 +1,414 @@
+{
+  "fecha": "2027-01-01",
+  "archivo": "viernes 1 de enero (imagen)",
+  "filas": [
+    [
+      "EFE SUR",
+      "",
+      "viernes, 1 de enero de 2027",
+      "EMPRESA FERROCARRILES DEL ESTADO",
+      "",
+      "EQUIPO TRACCIÓN CC"
+    ],
+    [
+      "TURNOS",
+      "",
+      "SERVICIOS",
+      "MAQUINISTA",
+      "AYUDANTE",
+      "APERTURA",
+      "",
+      "TRASLADO",
+      "BASE",
+      "",
+      "INICIO",
+      "",
+      "BASE",
+      "TRASLADO",
+      "TERMINO"
+    ],
+    [
+      "77",
+      "",
+      "REC EZ MAÑANA",
+      "R. MORA",
+      "D. AVELLO",
+      "EZ",
+      "07:00",
+      "",
+      "EZ",
+      "",
+      "07:00",
+      "",
+      "EZ",
+      "",
+      "14:30",
+      "EZ"
+    ],
+    [
+      "80",
+      "",
+      "20850-20882",
+      "C. BUSTAMANTE",
+      "M. NAVARRETE",
+      "LJ",
+      "07:20",
+      "",
+      "LJ CO",
+      "",
+      "07:20",
+      "",
+      "EZ V4",
+      "",
+      "12:30",
+      "EZ"
+    ],
+    [
+      "81",
+      "",
+      "20883-20857-844-20884",
+      "B. GONZALEZ",
+      "D. CASTILLO",
+      "EZ",
+      "07:45",
+      "",
+      "EZ",
+      "",
+      "07:45",
+      "",
+      "EZ",
+      "",
+      "14:15",
+      "EZ"
+    ],
+    [
+      "82",
+      "",
+      "REC VALLE",
+      "L. CARRIZO",
+      "D. GARRIDO",
+      "EZ",
+      "09:45",
+      "",
+      "",
+      "",
+      "11:30",
+      "",
+      "",
+      "",
+      "17:15",
+      "EZ"
+    ],
+    [
+      "83",
+      "",
+      "20887-859-846-20888",
+      "J. TAPIA",
+      "L. PEREZ",
+      "EZ",
+      "11:30",
+      "",
+      "EZ V4",
+      "",
+      "11:30",
+      "",
+      "EZ V4",
+      "",
+      "18:15",
+      "EZ"
+    ],
+    [
+      "86",
+      "",
+      "REC EZ TARDE",
+      "A. ASTETE",
+      "D. CONTRERAS",
+      "EZ",
+      "14:30",
+      "",
+      "EZ",
+      "",
+      "14:30",
+      "",
+      "EZ",
+      "",
+      "22:00",
+      "EZ"
+    ],
+    [
+      "89",
+      "",
+      "20889-20845-20848-20890",
+      "F. PAVEZ",
+      "C. BRAVO",
+      "EZ",
+      "15:15",
+      "",
+      "EZ",
+      "",
+      "15:15",
+      "",
+      "EZ",
+      "",
+      "22:15",
+      "EZ"
+    ],
+    [
+      "92",
+      "",
+      "REC EZ-20891-20847-maniobra",
+      "W. GONZALEZ",
+      "D. OÑATE",
+      "EZ",
+      "17:15",
+      "",
+      "EZ V4",
+      "",
+      "17:15",
+      "",
+      "LJ CO",
+      "",
+      "23:15",
+      "LJ"
+    ],
+    [
+      "",
+      "",
+      "DESCANSO"
+    ],
+    [
+      "",
+      "",
+      "J. CORTEZ",
+      "A. QUEIROLO",
+      "S. TORRES"
+    ],
+    [
+      "",
+      "",
+      "S. YAÑEZ",
+      "M. SANHUEZA",
+      "N. HENRIQUEZ"
+    ],
+    [
+      "",
+      "",
+      "B. MOLINA",
+      "O. HENRIQUEZ",
+      "G. DURAN"
+    ],
+    [
+      "",
+      "",
+      "J. CHAPARRO",
+      "C. VILLAR",
+      "E. SUAREZ"
+    ],
+    [
+      "",
+      "",
+      "W. SOLIS",
+      "M. HUIRCAN",
+      "C. ACUÑA"
+    ],
+    [
+      "",
+      "",
+      "R. GUTIERREZ",
+      "M. ARRIAGADA",
+      "H. RIQUELME"
+    ],
+    [
+      "",
+      "",
+      "R. PRADENAS",
+      "M. PEREIRA",
+      "G. LEIVA"
+    ],
+    [
+      "",
+      "",
+      "J. HERRERA",
+      "L. MONTALBA",
+      "D. PROVOSTE"
+    ],
+    [
+      "",
+      "",
+      "E. ROMAN",
+      "D. GALDAMES",
+      "J. MELO"
+    ],
+    [
+      "",
+      "",
+      "C. PUENTES",
+      "A. PARRA",
+      "B. BUSTAMANTE"
+    ],
+    [
+      "",
+      "",
+      "J. MONTIEL",
+      "S. PEÑA",
+      "L. ROJAS"
+    ],
+    [
+      "",
+      "",
+      "N. J. HENRIQUEZ",
+      "C. BIZAMA",
+      "C. PILAR"
+    ],
+    [
+      "",
+      "",
+      "P. DONOSO",
+      "C. CUEVAS",
+      "L. FERNANDEZ"
+    ],
+    [
+      "",
+      "",
+      "N. GONZALEZ",
+      "O. SANZANA",
+      "G. ARANDA"
+    ],
+    [
+      "",
+      "",
+      "A. ARRIAGADA",
+      "L. PEÑA",
+      "G. SOLAR"
+    ],
+    [
+      "",
+      "",
+      "M. VALLEJOS",
+      "S. PEDREROS",
+      "J. QUINTANA"
+    ],
+    [
+      "",
+      "",
+      "E. CONTRERAS",
+      "M. RAMOS",
+      "P. MUÑOZ"
+    ],
+    [
+      "",
+      "",
+      "B. ROCHA",
+      "E. RAMIREZ",
+      "N. OLMOS"
+    ],
+    [
+      "",
+      "",
+      "A. FUENTES",
+      "C. SOTO",
+      "L. PEDREROS"
+    ],
+    [
+      "",
+      "",
+      "B. HENRIQUEZ",
+      "C. BELLO",
+      "D. SAAVEDRA"
+    ],
+    [
+      "",
+      "",
+      "C. RIOS",
+      "B. ESPINOZA",
+      "B. TOLEDO"
+    ],
+    [
+      "",
+      "",
+      "O. LARENAS",
+      "M. RIFO",
+      "R. GARRIDO"
+    ],
+    [
+      "",
+      "",
+      "J. ZAMORA",
+      "B. NOVOA",
+      "C. ARREPOL"
+    ],
+    [
+      "",
+      "",
+      "G. BAHAMONDEZ",
+      "J. ARANEDA",
+      "V. PARRA"
+    ],
+    [
+      "",
+      "",
+      "J. MELLA",
+      "C. PILAR",
+      "G. BAHAMONDEZ"
+    ],
+    [
+      "",
+      "",
+      "J. CABEZA",
+      "J. BURGOS",
+      "L. PEÑA"
+    ],
+    [
+      "",
+      "",
+      "I. BURGOS PILAR",
+      "P. NAVARRETE",
+      "M. ROJAS"
+    ],
+    [
+      "",
+      "",
+      "A. SAAVEDRA",
+      "M. CONTRERAS",
+      "M. CHANDIA"
+    ],
+    [
+      "",
+      "",
+      "E. TOLEDO",
+      "C. HENRIQUEZ",
+      "G. ZUÑIGA"
+    ],
+    [
+      "",
+      "",
+      "LICENCIA MEDICA"
+    ],
+    [
+      "",
+      "",
+      "A. ASCENCIO (22-01)",
+      "P. REYES (21-01)",
+      "",
+      "",
+      "ITINERARIO VIGENTE N° 2-479 A, a contar del 19-12-2026."
+    ],
+    [
+      "",
+      "",
+      "FERIADO"
+    ],
+    [
+      "",
+      "",
+      "B. ANGEL (04-01)",
+      "C. DAZA (04-01)",
+      "V. MORALES (11-01)"
+    ],
+    [
+      "",
+      "",
+      "C. ALVEAR (04-01)"
+    ]
+  ]
+}
